@@ -12,7 +12,9 @@
 * org.apache.velocity:velocity:jar:1.7 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19186
   * commons-collections:commons-collections:jar:3.2.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19187
   * commons-lang:commons-lang:jar:2.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19188
-
+* org.apache.maven.plugin-tools:maven-plugin-annotations:jar:3.6.0 -> No CQ so far, only 3.5.0
+* org.apache.maven:maven-artifact:jar:3.6.0 -> No CQ so far, only 3.5.3
+  * org.codehaus.plexus:plexus-utils:jar:3.1.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19189 (base CQ for 3.1.0)
 
 ## Test
 * junit:junit:jar:4.12 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19179
@@ -21,6 +23,6 @@
 * org.mockito:mockito-core:jar:2.24.0 -> No CQ so far, only 2.23
   * net.bytebuddy:byte-buddy:jar:1.9.7 -> No CQ so far, only 1.9.0
   * net.bytebuddy:byte-buddy-agent:jar:1.9.7 -> No CQ so far, only 1.9.0
-  * org.objenesis:objenesis:jar:2.6 -> No CQ so far
+  * org.objenesis:objenesis:jar:2.6 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19190
 * org.codehaus.plexus:plexus-utils:jar:3.1.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19189 (base CQ for 3.1.0)
 
