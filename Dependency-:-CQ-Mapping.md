@@ -14,7 +14,7 @@
   * commons-lang:commons-lang:jar:2.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19188
 * org.apache.maven.plugin-tools:maven-plugin-annotations:jar:3.6.0 -> No CQ so far, only 3.5.0
 * org.apache.maven:maven-artifact:jar:3.6.0 -> No CQ so far, only 3.5.3
-  * org.codehaus.plexus:plexus-utils:jar:3.1.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19189 (base CQ for 3.1.0)
+* org.codehaus.plexus:plexus-utils:jar:3.1.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19189 (base CQ for 3.1.0)
 * org.apache.maven:maven-compat:jar:3.6.0 -> No CQ so far, only 3.5.3 (all sub deps not covered so far)
 * org.apache.maven:maven-core:jar:3.6.0 -> No CQ so far, only 3.5.3 (all sub deps not covered so far)
 * org.apache.maven.shared:maven-dependency-tree:jar:3.0.1 -> No CQ so far, only 2.2 (all sub deps not covered so far)
@@ -41,6 +41,16 @@
   * com.fasterxml.jackson.core:jackson-core:jar:2.9.8 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19200
 * com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.9.8 -> jackson-dataformat-yaml (base CQ for 2.9.7)
   * org.yaml:snakeyaml:jar:1.23 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19202
+* org.apache.maven.shared:maven-invoker:jar:3.0.1 -> No CQ so far, only 2.1.1
+* org.springframework:spring-web:jar:5.1.2.RELEASE -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19203
+  * org.springframework:spring-beans:jar:5.1.2.RELEASE -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19204
+  * org.springframework:spring-core:jar:5.1.2.RELEASE -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19205
+  * org.springframework:spring-jcl:jar:5.1.2.RELEASE -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19206
+* org.springframework.hateoas:spring-hateoas:jar:0.25.0.RELEASE -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19207
+  * org.springframework:spring-aop:jar:4.3.18.RELEASE -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19208 (base CQ for 4.3.12)
+  * org.springframework:spring-context:jar:4.3.18.RELEASE -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19209 (base CQ for 4.3.12)
+  * org.springframework:spring-expression:jar:4.3.18.RELEASE -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19210 (base CQ for 4.3.12)
+  * org.springframework:spring-webmvc:jar:4.3.18.RELEASE -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19211 (base CQ for 4.3.7)
 
 ## Test
 * junit:junit:jar:4.12 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19179
