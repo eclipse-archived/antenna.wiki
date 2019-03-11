@@ -24,6 +24,23 @@
 * org.gradle:gradle-base-services-groovy:jar:4.1 -> No CQ so far, are there newer versions?
 * org.gradle:gradle-logging:jar:4.1 -> No CQ so far, are there newer versions?
 * org.codehaus.groovy:groovy:jar:2.5.3 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19191 (base CQ for 2.5.2)
+* com.github.cliftonlabs:json-simple:jar:3.0.2 -> No CQ so far, only 1.1.1
+* org.kie:kie-api:jar:7.17.0.Final -> No CQ so far
+  * org.kie.soup:kie-soup-maven-support:jar:7.17.0.Final -> No CQ so far
+* org.kie:kie-internal:jar:7.17.0.Final -> No CQ so far
+* org.drools:drools-compiler:jar:7.17.0.Final -> No CQ so far (all sub deps not covered so far)
+* org.drools:drools-core:jar:7.17.0.Final -> No CQ so far (all sub deps not covered so far)
+* com.opencsv:opencsv:jar:4.4 -> No CQ so far, only 4.2
+  * org.apache.commons:commons-text:jar:1.3 -> No CQ so far, only 1.2 and 1.4
+  * commons-beanutils:commons-beanutils:jar:1.9.3 -> commons-beanutils:commons-beanutils:jar:1.9.3
+  * commons-collections:commons-collections:jar:3.2.2 -> CQ for 3.2.1 see above
+  * org.apache.commons:commons-collections4:jar:4.2 -> No CQ so far, only 4.1
+* org.apache.commons:commons-csv:jar:1.6 -> No CQ so far, only 1.5
+* com.fasterxml.jackson.core:jackson-databind:jar:2.9.8 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19198
+  * com.fasterxml.jackson.core:jackson-annotations:jar:2.9.8 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19199
+  * com.fasterxml.jackson.core:jackson-core:jar:2.9.8 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19200
+* com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.9.8 -> jackson-dataformat-yaml (base CQ for 2.9.7)
+  * org.yaml:snakeyaml:jar:1.23 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19202
 
 ## Test
 * junit:junit:jar:4.12 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19179
@@ -34,4 +51,10 @@
   * net.bytebuddy:byte-buddy-agent:jar:1.9.7 -> No CQ so far, only 1.9.0
   * org.objenesis:objenesis:jar:2.6 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19190
 * org.codehaus.plexus:plexus-utils:jar:3.1.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19189 (base CQ for 3.1.0)
+* org.apache.maven.plugin-testing:maven-plugin-testing-harness:jar:3.3.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19193
+  * org.codehaus.plexus:plexus-archiver:jar:2.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19194
+    * org.codehaus.plexus:plexus-container-default:jar:1.0-alpha-9-stable-1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19195 (base CQ for 1.0-beta-3.0.5 which is not approved, but how did approval for plexus-archiver work out?)
+    * org.codehaus.plexus:plexus-io:jar:2.0.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19196 (base CQ for 2.0.5)
+
+
 
