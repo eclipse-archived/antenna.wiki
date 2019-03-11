@@ -15,6 +15,15 @@
 * org.apache.maven.plugin-tools:maven-plugin-annotations:jar:3.6.0 -> No CQ so far, only 3.5.0
 * org.apache.maven:maven-artifact:jar:3.6.0 -> No CQ so far, only 3.5.3
   * org.codehaus.plexus:plexus-utils:jar:3.1.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19189 (base CQ for 3.1.0)
+* org.apache.maven:maven-compat:jar:3.6.0 -> No CQ so far, only 3.5.3 (all sub deps not covered so far)
+* org.apache.maven:maven-core:jar:3.6.0 -> No CQ so far, only 3.5.3 (all sub deps not covered so far)
+* org.apache.maven.shared:maven-dependency-tree:jar:3.0.1 -> No CQ so far, only 2.2 (all sub deps not covered so far)
+* org.gradle:gradle-core:jar:4.1 -> No CQ so far, are there newer versions?
+* org.gradle:gradle-model-core:jar:4.1 -> No CQ so far, are there newer versions?
+* org.gradle:gradle-base-services:jar:4.1 -> No CQ so far, are there newer versions?
+* org.gradle:gradle-base-services-groovy:jar:4.1 -> No CQ so far, are there newer versions?
+* org.gradle:gradle-logging:jar:4.1 -> No CQ so far, are there newer versions?
+* org.codehaus.groovy:groovy:jar:2.5.3 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19191 (base CQ for 2.5.2)
 
 ## Test
 * junit:junit:jar:4.12 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19179
