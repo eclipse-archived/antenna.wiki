@@ -9,6 +9,7 @@
   * ✅ commons-logging:commons-logging:jar:1.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19184
   * ✅ commons-codec:commons-codec:jar:1.11 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19185
 * ✅ commons-io:commons-io:jar:2.6 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19181
+* ✅ org.apache.commons:commons-lang3:jar:3.8.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19178
 * ✅ org.apache.velocity:velocity:jar:1.7 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19186
   * ✅ commons-collections:commons-collections:jar:3.2.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19187
   * ✅ commons-lang:commons-lang:jar:2.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19188
@@ -25,11 +26,10 @@
   * ✅ org.springframework:spring-context:jar:4.3.18.RELEASE -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19209 (base CQ for 4.3.12)
   * ✅ org.springframework:spring-expression:jar:4.3.18.RELEASE -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19210 (base CQ for 4.3.12)
   * ✅ org.springframework:spring-webmvc:jar:4.3.18.RELEASE -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19211 (base CQ for 4.3.7)
+* ✅ org.codehaus.groovy:groovy:jar:2.5.3 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19191 (base CQ for 2.5.2)
 
 ### CQ opened, IP team involved
-* 🔶 org.apache.commons:commons-lang3:jar:3.8.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19178
-* 🔶 org.codehaus.groovy:groovy:jar:2.5.3 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19191 (base CQ for 2.5.2)
-* 🔶 com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.9.8 -> http://dev.eclipse.org/ipzilla/show_bug.cgi?id=19201 (base CQ for 2.9.7)
+* ✅ com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.9.8 -> http://dev.eclipse.org/ipzilla/show_bug.cgi?id=19201 (base CQ for 2.9.7)
   * 🔶 org.yaml:snakeyaml:jar:1.23 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19202
 * 🔶 org.spdx:spdx-tools:jar:2.1.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19212 (base CQ for 2.1.0 with special state, subs so far not handled)
 
@@ -42,7 +42,7 @@
 * com.github.cliftonlabs:json-simple:jar:3.0.2 -> No CQ so far, only 1.1.1
 * com.opencsv:opencsv:jar:4.4 -> No CQ so far, only 4.2
   * org.apache.commons:commons-text:jar:1.3 -> No CQ so far, only 1.2 and 1.4
-  * 🔶 commons-beanutils:commons-beanutils:jar:1.9.3 -> http://dev.eclipse.org/ipzilla/show_bug.cgi?id=19197
+  * ✅ commons-beanutils:commons-beanutils:jar:1.9.3 -> http://dev.eclipse.org/ipzilla/show_bug.cgi?id=19197
   * ✅ commons-collections:commons-collections:jar:3.2.2 -> CQ for 3.2.1 see above
   * org.apache.commons:commons-collections4:jar:4.2 -> No CQ so far, only 4.1
 * org.apache.commons:commons-csv:jar:1.6 -> No CQ so far, only 1.5
@@ -63,9 +63,11 @@
 
 ## Test
 
-### CQ opened, IP team involved
+### CQ processed
 * ✅ junit:junit:jar:4.12 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19179
-  * 🔶 org.hamcrest:hamcrest-core:jar:1.3 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19180
+  * ✅ org.hamcrest:hamcrest-core:jar:1.3 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19180
+
+### CQ opened, IP team involved
 * ✅ org.apache.maven.plugin-testing:maven-plugin-testing-harness:jar:3.3.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19193
   * ✅ org.codehaus.plexus:plexus-archiver:jar:2.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19194
     * 🔶 org.codehaus.plexus:plexus-container-default:jar:1.0-alpha-9-stable-1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19195 (base CQ for 1.0-beta-3.0.5 which is not approved, but how did approval for plexus-archiver work out?, there is another strange sub dependency)
