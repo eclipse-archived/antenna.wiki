@@ -3,16 +3,16 @@
 ## Compile
 
 ### CQ processed
-* ✅ org.slf4j:slf4j-api:jar:1.7.25 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19177
+* ✅ commons-io:commons-io:jar:2.6 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19181
+* ✅ org.apache.commons:commons-lang3:jar:3.8.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19178
 * ✅ org.apache.httpcomponents:httpclient:jar:4.5.7 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19182
   * ✅ org.apache.httpcomponents:httpcore:jar:4.4.11 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19183
   * ✅ commons-logging:commons-logging:jar:1.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19184
   * ✅ commons-codec:commons-codec:jar:1.11 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19185
-* ✅ commons-io:commons-io:jar:2.6 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19181
-* ✅ org.apache.commons:commons-lang3:jar:3.8.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19178
 * ✅ org.apache.velocity:velocity:jar:1.7 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19186
   * ✅ commons-collections:commons-collections:jar:3.2.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19187
   * ✅ commons-lang:commons-lang:jar:2.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19188
+* ✅ org.slf4j:slf4j-api:jar:1.7.25 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19177
 * ✅ com.fasterxml.jackson.core:jackson-databind:jar:2.9.8 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19198
   * ✅ com.fasterxml.jackson.core:jackson-annotations:jar:2.9.8 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19199
   * ✅ com.fasterxml.jackson.core:jackson-core:jar:2.9.8 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19200
