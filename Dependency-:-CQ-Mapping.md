@@ -34,21 +34,16 @@
 * 🔶 org.spdx:spdx-tools:jar:2.1.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19212 (base CQ for 2.1.0 with special state, subs so far not handled)
 
 ### CQ not opened, related CQ exists
+* org.apache.commons:commons-csv:jar:1.5 -> Piggy back CQ needs to be created
 * org.apache.maven.plugin-tools:maven-plugin-annotations:jar:3.6.0 -> No CQ so far, only 3.5.0
 * org.apache.maven:maven-artifact:jar:3.6.0 -> No CQ so far, only 3.5.3
 * org.apache.maven:maven-compat:jar:3.6.0 -> No CQ so far, only 3.5.3 (all sub deps not covered so far)
 * org.apache.maven:maven-core:jar:3.6.0 -> No CQ so far, only 3.5.3 (all sub deps not covered so far)
 * org.apache.maven.shared:maven-dependency-tree:jar:3.0.1 -> No CQ so far, only 2.2 (all sub deps not covered so far)
-* com.github.cliftonlabs:json-simple:jar:3.0.2 -> No CQ so far, only 1.1.1
-* com.opencsv:opencsv:jar:4.4 -> No CQ so far, only 4.2
-  * org.apache.commons:commons-text:jar:1.3 -> No CQ so far, only 1.2 and 1.4
-  * ✅ commons-beanutils:commons-beanutils:jar:1.9.3 -> http://dev.eclipse.org/ipzilla/show_bug.cgi?id=19197
-  * ✅ commons-collections:commons-collections:jar:3.2.2 -> CQ for 3.2.1 see above
-  * org.apache.commons:commons-collections4:jar:4.2 -> No CQ so far, only 4.1
-* org.apache.commons:commons-csv:jar:1.6 -> No CQ so far, only 1.5
 * org.apache.maven.shared:maven-invoker:jar:3.0.1 -> No CQ so far, only 2.1.1
 
 ### To be handled
+* com.github.cliftonlabs:json-simple:jar:3.0.2 -> No CQ so far, only for googlecode:json-simple:1.1.1
 * org.jvnet.jaxb2_commons:jaxb2-basics-runtime:jar:1.11.1 -> No CQ so far
 * org.gradle:gradle-core:jar:4.1 -> No CQ so far, are there newer versions, CQ exist for them?
 * org.gradle:gradle-model-core:jar:4.1 -> No CQ so far, are there newer versions, CQ exist for them?
