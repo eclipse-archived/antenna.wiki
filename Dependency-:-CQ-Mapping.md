@@ -31,10 +31,11 @@
 * ✅ org.codehaus.groovy:groovy:jar:2.5.3 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19191 (base CQ for 2.5.2)
 
 ### CQ opened, IP team involved
+* 🔶 org.apache.commons:commons-csv:jar:1.5 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19287
+* 🔶 com.github.cliftonlabs:json-simple:jar:3.0.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19288
 * 🔶 org.spdx:spdx-tools:jar:2.1.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19212 (base CQ for 2.1.0 with special state, subs so far not handled)
 
 ### CQ not opened, related CQ exists
-* org.apache.commons:commons-csv:jar:1.5 -> Piggy back CQ needs to be created
 * org.apache.maven.plugin-tools:maven-plugin-annotations:jar:3.6.0 -> No CQ so far, only 3.5.0
 * org.apache.maven:maven-artifact:jar:3.6.0 -> No CQ so far, only 3.5.3
 * org.apache.maven:maven-compat:jar:3.6.0 -> No CQ so far, only 3.5.3 (all sub deps not covered so far)
@@ -43,7 +44,6 @@
 * org.apache.maven.shared:maven-invoker:jar:3.0.1 -> No CQ so far, only 2.1.1
 
 ### To be handled
-* com.github.cliftonlabs:json-simple:jar:3.0.2 -> No CQ so far, only for googlecode:json-simple:1.1.1
 * org.jvnet.jaxb2_commons:jaxb2-basics-runtime:jar:1.11.1 -> No CQ so far
 * org.gradle:gradle-core:jar:4.1 -> No CQ so far, are there newer versions, CQ exist for them?
 * org.gradle:gradle-model-core:jar:4.1 -> No CQ so far, are there newer versions, CQ exist for them?
@@ -61,22 +61,19 @@
 ### CQ processed
 * ✅ junit:junit:jar:4.12 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19179
   * ✅ org.hamcrest:hamcrest-core:jar:1.3 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19180
+* ✅ org.mockito:mockito-core:jar:2.23.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19283
+  * ✅ net.bytebuddy:byte-buddy:jar:1.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19284
+  * ✅ net.bytebuddy:byte-buddy-agent:jar:1.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19285
+  * ✅ org.objenesis:objenesis:jar:2.6 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19190
 
 ### CQ opened, IP team involved
+* 🔶 org.assertj:assertj-core:jar:3.11.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19286
 * ✅ org.apache.maven.plugin-testing:maven-plugin-testing-harness:jar:3.3.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19193
   * ✅ org.codehaus.plexus:plexus-archiver:jar:2.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19194
     * 🔶 org.codehaus.plexus:plexus-container-default:jar:1.0-alpha-9-stable-1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19195 (base CQ for 1.0-beta-3.0.5 which is not approved, but how did approval for plexus-archiver work out?, there is another strange sub dependency)
     * ✅ org.codehaus.plexus:plexus-io:jar:2.0.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19196 (base CQ for 2.0.5)
 
-### CQ not opened, related CQ exists
-* org.mockito:mockito-core:jar:2.24.0 -> No CQ so far, only 2.23
-  * net.bytebuddy:byte-buddy:jar:1.9.7 -> No CQ so far, only 1.9.0
-  * net.bytebuddy:byte-buddy-agent:jar:1.9.7 -> No CQ so far, only 1.9.0
-  * ✅ org.objenesis:objenesis:jar:2.6 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19190
-
 ### To be handled
-* org.assertj:assertj-core:jar:3.11.1 -> CQ (von Max) not fully approved: https://dev.eclipse.org/ipzilla/show_bug.cgi?id=18519
 * org.springframework:spring-test:jar:5.1.2.RELEASE -> No CQ so far, only 4.3.17
-* org.glassfish:javax.json:jar:1.1.4 -> No CQ so far
 
 
