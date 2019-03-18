@@ -77,8 +77,8 @@
     * org.apache.commons:commons-collections4:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19336
   * org.apache.poi:poi-ooxml:jar:3.15
     * org.apache.poi:poi-ooxml-schemas:jar:3.15
-      * org.apache.xmlbeans:xmlbeans:jar:2.6.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19337
-        * stax:stax-api:jar:1.0.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19338
+      * ✅ org.apache.xmlbeans:xmlbeans:jar:2.6.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19337
+        * ✅ stax:stax-api:jar:1.0.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19338
     * com.github.virtuald:curvesapi:jar:1.04 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19339
   * net.sf.opencsv:opencsv:jar:2.3 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19340
   * nu.validator.htmlparser:htmlparser:jar:1.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19341
