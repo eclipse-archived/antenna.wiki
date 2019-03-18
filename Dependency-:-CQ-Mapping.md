@@ -18,6 +18,7 @@
   * ✅ com.fasterxml.jackson.core:jackson-core:jar:2.9.8 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19200
 * ✅ com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.9.8 -> http://dev.eclipse.org/ipzilla/show_bug.cgi?id=19201 (base CQ for 2.9.7)
   * ✅ org.yaml:snakeyaml:jar:1.23 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19202
+* ✅ com.github.cliftonlabs:json-simple:jar:3.0.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19288
 * ✅ org.springframework:spring-web:jar:5.1.2.RELEASE -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19203
   * ✅ org.springframework:spring-beans:jar:5.1.2.RELEASE -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19204
   * ✅ org.springframework:spring-core:jar:5.1.2.RELEASE -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19205
@@ -31,20 +32,41 @@
 * ✅ org.codehaus.groovy:groovy:jar:2.5.3 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19191 (base CQ for 2.5.2)
 
 ### CQ opened, IP team involved
+* 🔶 org.jvnet.jaxb2_commons:jaxb2-basics-runtime:jar:1.11.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19297
 * 🔶 org.apache.commons:commons-csv:jar:1.5 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19287
-* 🔶 com.github.cliftonlabs:json-simple:jar:3.0.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19288
 * 🔶 org.spdx:spdx-tools:jar:2.1.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19212 (base CQ for 2.1.0 with special state, subs so far not handled)
 
 ### CQ not opened, related CQ exists
-* org.apache.maven.plugin-tools:maven-plugin-annotations:jar:3.6.0 -> No CQ so far, only 3.5.0
-* org.apache.maven:maven-artifact:jar:3.6.0 -> No CQ so far, only 3.5.3
-* org.apache.maven:maven-compat:jar:3.6.0 -> No CQ so far, only 3.5.3 (all sub deps not covered so far)
-* org.apache.maven:maven-core:jar:3.6.0 -> No CQ so far, only 3.5.3 (all sub deps not covered so far)
+* org.apache.maven:maven-plugin-api:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19298
+  * org.apache.maven:maven-model:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19299
+* org.apache.maven:maven-artifact:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19300
+* org.apache.maven.plugin-tools:maven-plugin-annotations:jar:3.5.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19301 (base CQ for 3.5.1)
+* org.apache.maven:maven-compat:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19302
+  * org.apache.maven:maven-model-builder:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19303
+    * org.apache.maven:maven-builder-support:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19304
+    * com.google.guava:guava:jar:18.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19305
+  * org.apache.maven:maven-settings:jar:3.3.9 -> org.apache.maven:maven-settings:jar:3.3.9
+  * org.codehaus.plexus:plexus-interpolation:jar:1.21 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19307
+  * org.codehaus.plexus:plexus-component-annotations:jar:1.6 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19308
+  * org.apache.maven.wagon:wagon-provider-api:jar:2.10 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19309
+* org.apache.maven:maven-core:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19310
+  * org.apache.maven:maven-settings-builder:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19311
+  * org.apache.maven:maven-repository-metadata:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19312
+  * org.apache.maven:maven-aether-provider:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19313
+  * com.google.inject:guice:jar:no_aop:4.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19314
+    * javax.inject:javax.inject:jar:1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19316
+    * aopalliance:aopalliance:jar:1.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19315
+  * org.codehaus.plexus:plexus-classworlds:jar:2.5.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19317
+  * org.sonatype.plexus:plexus-sec-dispatcher:jar:1.3 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19318
+    * org.sonatype.plexus:plexus-cipher:jar:1.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19319
 * org.apache.maven.shared:maven-dependency-tree:jar:3.0.1 -> No CQ so far, only 2.2 (all sub deps not covered so far)
+
+
+
+
 * org.apache.maven.shared:maven-invoker:jar:3.0.1 -> No CQ so far, only 2.1.1
 
 ### To be handled
-* org.jvnet.jaxb2_commons:jaxb2-basics-runtime:jar:1.11.1 -> No CQ so far
 * org.gradle:gradle-core:jar:4.1 -> No CQ so far, are there newer versions, CQ exist for them?
 * org.gradle:gradle-model-core:jar:4.1 -> No CQ so far, are there newer versions, CQ exist for them?
 * org.gradle:gradle-base-services:jar:4.1 -> No CQ so far, are there newer versions, CQ exist for them?
