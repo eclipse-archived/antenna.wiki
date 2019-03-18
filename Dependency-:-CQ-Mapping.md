@@ -30,41 +30,36 @@
   * ✅ org.springframework:spring-expression:jar:4.3.18.RELEASE -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19210 (base CQ for 4.3.12)
   * ✅ org.springframework:spring-webmvc:jar:4.3.18.RELEASE -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19211 (base CQ for 4.3.7)
 * ✅ org.codehaus.groovy:groovy:jar:2.5.3 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19191 (base CQ for 2.5.2)
+* ✅ org.jvnet.jaxb2_commons:jaxb2-basics-runtime:jar:1.11.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19297
+* ✅ org.apache.maven:maven-plugin-api:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19298
+  * ✅ org.apache.maven:maven-model:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19299
+* ✅ org.apache.maven:maven-artifact:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19300
+* ✅ org.apache.maven:maven-compat:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19302
+  * ✅ org.apache.maven:maven-model-builder:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19303
+    * ✅ org.apache.maven:maven-builder-support:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19304
+    * ✅ com.google.guava:guava:jar:18.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19305
+  * ✅ org.apache.maven:maven-settings:jar:3.3.9 -> org.apache.maven:maven-settings:jar:3.3.9
+  * ✅ org.codehaus.plexus:plexus-interpolation:jar:1.21 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19307
+  * ✅ org.codehaus.plexus:plexus-component-annotations:jar:1.6 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19308
+  * ✅ org.apache.maven.wagon:wagon-provider-api:jar:2.10 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19309
+* ✅ org.apache.maven.shared:maven-dependency-tree:jar:3.0.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19321
 
 ### CQ opened, IP team involved
-* 🔶 org.jvnet.jaxb2_commons:jaxb2-basics-runtime:jar:1.11.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19297
 * 🔶 org.apache.commons:commons-csv:jar:1.5 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19287
 * 🔶 org.spdx:spdx-tools:jar:2.1.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19212 (base CQ for 2.1.0 with special state, subs so far not handled)
-
-### CQ not opened, related CQ exists
-* org.apache.maven:maven-plugin-api:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19298
-  * org.apache.maven:maven-model:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19299
-* org.apache.maven:maven-artifact:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19300
-* org.apache.maven.plugin-tools:maven-plugin-annotations:jar:3.5.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19301 (base CQ for 3.5.1)
-* org.apache.maven:maven-compat:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19302
-  * org.apache.maven:maven-model-builder:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19303
-    * org.apache.maven:maven-builder-support:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19304
-    * com.google.guava:guava:jar:18.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19305
-  * org.apache.maven:maven-settings:jar:3.3.9 -> org.apache.maven:maven-settings:jar:3.3.9
-  * org.codehaus.plexus:plexus-interpolation:jar:1.21 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19307
-  * org.codehaus.plexus:plexus-component-annotations:jar:1.6 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19308
-  * org.apache.maven.wagon:wagon-provider-api:jar:2.10 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19309
-* org.apache.maven:maven-core:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19310
-  * org.apache.maven:maven-settings-builder:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19311
-  * org.apache.maven:maven-repository-metadata:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19312
-  * org.apache.maven:maven-aether-provider:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19313
-  * com.google.inject:guice:jar:no_aop:4.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19314
-    * javax.inject:javax.inject:jar:1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19316
-    * aopalliance:aopalliance:jar:1.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19315
-  * org.codehaus.plexus:plexus-classworlds:jar:2.5.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19317
-  * org.sonatype.plexus:plexus-sec-dispatcher:jar:1.3 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19318
-    * org.sonatype.plexus:plexus-cipher:jar:1.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19319
-* org.apache.maven.shared:maven-dependency-tree:jar:3.0.1 -> No CQ so far, only 2.2 (all sub deps not covered so far)
-
-
-
-
-* org.apache.maven.shared:maven-invoker:jar:3.0.1 -> No CQ so far, only 2.1.1
+* 🔶 org.apache.maven.plugin-tools:maven-plugin-annotations:jar:3.5.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19301 (base CQ for 3.5.1)
+* ✅ org.apache.maven:maven-core:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19310
+  * ✅ org.apache.maven:maven-settings-builder:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19311
+  * 🔶 org.apache.maven:maven-repository-metadata:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19312
+  * ✅ org.apache.maven:maven-aether-provider:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19313
+  * ✅ com.google.inject:guice:jar:no_aop:4.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19314
+    * ✅ javax.inject:javax.inject:jar:1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19316
+    * ✅ aopalliance:aopalliance:jar:1.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19315
+  * ✅ org.codehaus.plexus:plexus-classworlds:jar:2.5.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19317
+  * ✅ org.sonatype.plexus:plexus-sec-dispatcher:jar:1.3 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19318
+    * ✅ org.sonatype.plexus:plexus-cipher:jar:1.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19319
+* org.apache.maven.shared:maven-invoker:jar:3.0.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19322
+  * ✅ org.apache.maven.shared:maven-shared-utils:jar:3.2.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19323
 
 ### To be handled
 * org.gradle:gradle-core:jar:4.1 -> No CQ so far, are there newer versions, CQ exist for them?
@@ -92,10 +87,7 @@
 * 🔶 org.assertj:assertj-core:jar:3.11.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19286
 * ✅ org.apache.maven.plugin-testing:maven-plugin-testing-harness:jar:3.3.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19193
   * ✅ org.codehaus.plexus:plexus-archiver:jar:2.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19194
-    * 🔶 org.codehaus.plexus:plexus-container-default:jar:1.0-alpha-9-stable-1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19195 (base CQ for 1.0-beta-3.0.5 which is not approved, but how did approval for plexus-archiver work out?, there is another strange sub dependency)
+    * 🔶 org.codehaus.plexus:plexus-container-default:jar:1.0-alpha-9-stable-1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19195
     * ✅ org.codehaus.plexus:plexus-io:jar:2.0.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19196 (base CQ for 2.0.5)
-
-### To be handled
-* org.springframework:spring-test:jar:5.1.2.RELEASE -> No CQ so far, only 4.3.17
-
+* 🔶 org.springframework:spring-test:jar:5.1.2.RELEASE -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19324
 
