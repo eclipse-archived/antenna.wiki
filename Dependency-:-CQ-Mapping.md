@@ -62,9 +62,9 @@
   * ✅  org.apache.jena:jena-tdb:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19357
     * ✅ org.apache.jena:jena-arq:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19358
       * 🔶 org.apache.jena:jena-core:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19359
-        * commons-cli:commons-cli:jar:1.4
+        * 🔶 commons-cli:commons-cli:jar:1.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19371
         * ✅ org.apache.jena:jena-base:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19360
-          * org.apache.commons:commons-compress:jar:1.17
+          * 🔶 org.apache.commons:commons-compress:jar:1.17 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19372
           * 🔶 com.github.andrewoma.dexx:collection:jar:0.7 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19326
         * 🔶 org.apache.jena:jena-shaded-guava:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19361
         * ✅ com.github.jsonld-java:jsonld-java:jar:0.12.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19327
@@ -83,10 +83,10 @@
       * ✅ org.antlr:stringtemplate:jar:3.2.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19334
       * 🔶 antlr:antlr:jar:2.7.7 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19369
     * 🔶 org.antlr:ST4:jar:4.0.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19335
-  * org.apache.poi:poi:jar:3.15
+  * 🔶 org.apache.poi:poi:jar:3.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19373
     * 🔶 org.apache.commons:commons-collections4:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19336
-  * org.apache.poi:poi-ooxml:jar:3.15
-    * org.apache.poi:poi-ooxml-schemas:jar:3.15
+  * 🔶 org.apache.poi:poi-ooxml:jar:3.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19374
+    * 🔶 org.apache.poi:poi-ooxml-schemas:jar:3.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19375
       * ✅ org.apache.xmlbeans:xmlbeans:jar:2.6.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19337
         * ✅ stax:stax-api:jar:1.0.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19338
     * 🔶 com.github.virtuald:curvesapi:jar:1.04 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19339
@@ -94,12 +94,12 @@
   * 🔶 nu.validator.htmlparser:htmlparser:jar:1.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19341
   * ✅ org.jsoup:jsoup:jar:1.7.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19342
   * 🔶 com.google.guava:guava:jar:16.0.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19343
-  * com.github.spullara.mustache.java:compiler:jar:0.7.9 
-  * org.apache.logging.log4j:log4j-api:jar:2.10.0
-  * org.apache.logging.log4j:log4j-core:jar:2.10.0
-  * org.apache.logging.log4j:log4j-slf4j-impl:jar:2.10.0
+  * 🔶 com.github.spullara.mustache.java:compiler:jar:0.7.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19377
+  * 🔶 org.apache.logging.log4j:log4j-api:jar:2.10.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19378
+  * 🔶 org.apache.logging.log4j:log4j-core:jar:2.10.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19379
+  * 🔶 org.apache.logging.log4j:log4j-slf4j-impl:jar:2.10.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19380
   * 🔶 com.google.code.gson:gson:jar:2.8.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19344
-  * net.sf.saxon:saxon-dom:jar:8.7  
+  * 🔶 net.sf.saxon:saxon-dom:jar:8.7 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19381
 * 🔶 org.apache.maven.plugin-tools:maven-plugin-annotations:jar:3.5.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19301 (base CQ for 3.5.1)
 * ✅ org.apache.maven:maven-core:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19310
   * ✅ org.apache.maven:maven-settings-builder:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19311
