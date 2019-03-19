@@ -97,7 +97,7 @@
   * 🔶 com.github.spullara.mustache.java:compiler:jar:0.7.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19377
   * 🔶 org.apache.logging.log4j:log4j-api:jar:2.10.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19378
   * 🔶 org.apache.logging.log4j:log4j-core:jar:2.10.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19379
-  * 🔶 org.apache.logging.log4j:log4j-slf4j-impl:jar:2.10.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19380
+  * ✅ org.apache.logging.log4j:log4j-slf4j-impl:jar:2.10.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19380
   * 🔶 com.google.code.gson:gson:jar:2.8.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19344
   * 🔶 net.sf.saxon:saxon-dom:jar:8.7 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19381
 * 🔶 org.apache.maven.plugin-tools:maven-plugin-annotations:jar:3.5.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19301 (base CQ for 3.5.1)
