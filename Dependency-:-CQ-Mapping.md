@@ -46,6 +46,16 @@
 * ✅ org.apache.maven.shared:maven-dependency-tree:jar:3.0.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19321
 * ✅ org.apache.maven.shared:maven-invoker:jar:3.0.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19322
   * ✅ org.apache.maven.shared:maven-shared-utils:jar:3.2.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19323
+* ✅ org.gradle:gradle-core:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19347
+* ✅ org.gradle:gradle-model-core:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19348
+* ✅ org.gradle:gradle-base-services:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19349
+* ✅ org.gradle:gradle-base-services-groovy:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19350
+* ✅ org.gradle:gradle-logging:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19351
+* ✅ org.kie:kie-api:jar:7.17.0.Final -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19352
+  * ✅ org.kie.soup:kie-soup-maven-support:jar:7.17.0.Final -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19353
+* ✅ org.kie:kie-internal:jar:7.17.0.Final -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19354
+* ✅ org.drools:drools-compiler:jar:7.17.0.Final -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19355
+* ✅ org.drools:drools-core:jar:7.17.0.Final -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19356
 
 ### CQ opened, IP team involved
 * ✅ org.spdx:spdx-tools:jar:2.1.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19212
@@ -101,16 +111,6 @@
   * ✅ org.codehaus.plexus:plexus-classworlds:jar:2.5.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19317
   * ✅ org.sonatype.plexus:plexus-sec-dispatcher:jar:1.3 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19318
     * ✅ org.sonatype.plexus:plexus-cipher:jar:1.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19319
-* ✅ org.gradle:gradle-core:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19347
-* 🔶 org.gradle:gradle-model-core:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19348
-* ✅ org.gradle:gradle-base-services:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19349
-* ✅ org.gradle:gradle-base-services-groovy:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19350
-* ✅ org.gradle:gradle-logging:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19351
-* ✅ org.kie:kie-api:jar:7.17.0.Final -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19352
-  * ✅ org.kie.soup:kie-soup-maven-support:jar:7.17.0.Final -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19353
-* ✅ org.kie:kie-internal:jar:7.17.0.Final -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19354
-* ✅ org.drools:drools-compiler:jar:7.17.0.Final -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19355
-* ✅ org.drools:drools-core:jar:7.17.0.Final -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19356
 
 ## Test
 
