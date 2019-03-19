@@ -62,7 +62,7 @@
   * ✅  org.apache.jena:jena-tdb:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19357
     * ✅ org.apache.jena:jena-arq:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19358
       * 🔶 org.apache.jena:jena-core:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19359
-        * 🔶 commons-cli:commons-cli:jar:1.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19371
+        * ✅ commons-cli:commons-cli:jar:1.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19371
         * ✅ org.apache.jena:jena-base:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19360
           * 🔶 org.apache.commons:commons-compress:jar:1.17 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19372
           * 🔶 com.github.andrewoma.dexx:collection:jar:0.7 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19326
@@ -85,7 +85,7 @@
     * 🔶 org.antlr:ST4:jar:4.0.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19335
   * 🔶 org.apache.poi:poi:jar:3.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19373
     * 🔶 org.apache.commons:commons-collections4:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19336
-  * 🔶 org.apache.poi:poi-ooxml:jar:3.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19374
+  * ✅ org.apache.poi:poi-ooxml:jar:3.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19374
     * 🔶 org.apache.poi:poi-ooxml-schemas:jar:3.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19375
       * ✅ org.apache.xmlbeans:xmlbeans:jar:2.6.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19337
         * ✅ stax:stax-api:jar:1.0.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19338
