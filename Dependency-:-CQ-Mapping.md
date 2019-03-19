@@ -49,11 +49,11 @@
 
 ### CQ opened, IP team involved
 * ✅ org.spdx:spdx-tools:jar:2.1.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19212
-  * 🔶 org.apache.jena:jena-tdb:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19357
-    * 🔶 org.apache.jena:jena-arq:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19358
+  * ✅  org.apache.jena:jena-tdb:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19357
+    * ✅ org.apache.jena:jena-arq:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19358
       * 🔶 org.apache.jena:jena-core:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19359
         * commons-cli:commons-cli:jar:1.4
-        * 🔶 org.apache.jena:jena-base:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19360
+        * ✅ org.apache.jena:jena-base:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19360
           * org.apache.commons:commons-compress:jar:1.17
           * 🔶 com.github.andrewoma.dexx:collection:jar:0.7 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19326
         * 🔶 org.apache.jena:jena-shaded-guava:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19361
@@ -61,12 +61,12 @@
         * ✅ org.apache.httpcomponents:httpclient-cache:jar:4.5.5 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19328 (base CQ for 4.5.3)
         * ✅ org.apache.thrift:libthrift:jar:0.10.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19329
         * ✅ org.slf4j:jcl-over-slf4j:jar:1.7.25 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19330
-    * 🔶 org.apache.jena:jena-tdb2:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19362
-      * 🔶 org.apache.jena:jena-dboe-trans-data:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19363
-        * 🔶 org.apache.jena:jena-dboe-transaction:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19364
-          * 🔶 org.apache.jena:jena-dboe-base:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19365
-        * 🔶 org.apache.jena:jena-dboe-index:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19366
-    * 🔶 org.apache.jena:jena-rdfconnection:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19367
+    * ✅ org.apache.jena:jena-tdb2:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19362
+      * ✅ org.apache.jena:jena-dboe-trans-data:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19363
+        * ✅ org.apache.jena:jena-dboe-transaction:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19364
+          * ✅ org.apache.jena:jena-dboe-base:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19365
+        * ✅ org.apache.jena:jena-dboe-index:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19366
+    * ✅ org.apache.jena:jena-rdfconnection:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19367
   * 🔶 org.apache.jena:jena-iri:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19368
   * 🔶 org.antlr:antlr:jar:3.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19332
     * ✅ org.antlr:antlr-runtime:jar:3.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19332
@@ -82,7 +82,7 @@
     * 🔶 com.github.virtuald:curvesapi:jar:1.04 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19339
   * 🔶 net.sf.opencsv:opencsv:jar:2.3 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19340
   * 🔶 nu.validator.htmlparser:htmlparser:jar:1.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19341
-  * 🔶 org.jsoup:jsoup:jar:1.7.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19342
+  * ✅ org.jsoup:jsoup:jar:1.7.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19342
   * 🔶 com.google.guava:guava:jar:16.0.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19343
   * com.github.spullara.mustache.java:compiler:jar:0.7.9 
   * org.apache.logging.log4j:log4j-api:jar:2.10.0
@@ -101,16 +101,16 @@
   * ✅ org.codehaus.plexus:plexus-classworlds:jar:2.5.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19317
   * ✅ org.sonatype.plexus:plexus-sec-dispatcher:jar:1.3 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19318
     * ✅ org.sonatype.plexus:plexus-cipher:jar:1.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19319
-* 🔶 org.gradle:gradle-core:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19347
+* ✅ org.gradle:gradle-core:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19347
 * 🔶 org.gradle:gradle-model-core:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19348
-* 🔶 org.gradle:gradle-base-services:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19349
-* 🔶 org.gradle:gradle-base-services-groovy:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19350
-* 🔶 org.gradle:gradle-logging:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19351
-* 🔶 org.kie:kie-api:jar:7.17.0.Final -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19352
-  * 🔶 org.kie.soup:kie-soup-maven-support:jar:7.17.0.Final -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19353
-* 🔶 org.kie:kie-internal:jar:7.17.0.Final -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19354
-* 🔶 org.drools:drools-compiler:jar:7.17.0.Final -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19355
-* 🔶 org.drools:drools-core:jar:7.17.0.Final -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19356
+* ✅ org.gradle:gradle-base-services:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19349
+* ✅ org.gradle:gradle-base-services-groovy:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19350
+* ✅ org.gradle:gradle-logging:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19351
+* ✅ org.kie:kie-api:jar:7.17.0.Final -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19352
+  * ✅ org.kie.soup:kie-soup-maven-support:jar:7.17.0.Final -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19353
+* ✅ org.kie:kie-internal:jar:7.17.0.Final -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19354
+* ✅ org.drools:drools-compiler:jar:7.17.0.Final -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19355
+* ✅ org.drools:drools-core:jar:7.17.0.Final -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19356
 
 ## Test
 
