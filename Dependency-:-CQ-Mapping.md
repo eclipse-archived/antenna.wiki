@@ -64,7 +64,7 @@
       * 🔶 org.apache.jena:jena-core:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19359
         * ✅ commons-cli:commons-cli:jar:1.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19371
         * ✅ org.apache.jena:jena-base:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19360
-          * 🔶 org.apache.commons:commons-compress:jar:1.17 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19372
+          * ✅ org.apache.commons:commons-compress:jar:1.17 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19372
           * 🔶 com.github.andrewoma.dexx:collection:jar:0.7 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19326
         * 🔶 org.apache.jena:jena-shaded-guava:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19361
         * ✅ com.github.jsonld-java:jsonld-java:jar:0.12.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19327
@@ -83,7 +83,7 @@
       * ✅ org.antlr:stringtemplate:jar:3.2.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19334
       * 🔶 antlr:antlr:jar:2.7.7 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19369
     * 🔶 org.antlr:ST4:jar:4.0.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19335
-  * 🔶 org.apache.poi:poi:jar:3.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19373
+  * ✅ org.apache.poi:poi:jar:3.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19373
     * 🔶 org.apache.commons:commons-collections4:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19336
   * ✅ org.apache.poi:poi-ooxml:jar:3.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19374
     * 🔶 org.apache.poi:poi-ooxml-schemas:jar:3.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19375
