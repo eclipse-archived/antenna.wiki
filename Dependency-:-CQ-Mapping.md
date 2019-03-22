@@ -66,7 +66,7 @@
         * ✅ org.apache.jena:jena-base:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19360
           * ✅ org.apache.commons:commons-compress:jar:1.17 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19372
           * ✅ com.github.andrewoma.dexx:collection:jar:0.7 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19326
-        * 🔶 org.apache.jena:jena-shaded-guava:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19361
+        * ✅ org.apache.jena:jena-shaded-guava:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19361
         * ✅ com.github.jsonld-java:jsonld-java:jar:0.12.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19327
         * ✅ org.apache.httpcomponents:httpclient-cache:jar:4.5.5 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19328 (base CQ for 4.5.3)
         * ✅ org.apache.thrift:libthrift:jar:0.10.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19329
