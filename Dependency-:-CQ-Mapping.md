@@ -46,6 +46,17 @@
 * ✅ org.apache.maven.shared:maven-dependency-tree:jar:3.0.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19321
 * ✅ org.apache.maven.shared:maven-invoker:jar:3.0.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19322
   * ✅ org.apache.maven.shared:maven-shared-utils:jar:3.2.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19323
+* ✅ org.apache.maven.plugin-tools:maven-plugin-annotations:jar:3.5.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19301 (base CQ for 3.5.1)
+* ✅ org.apache.maven:maven-core:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19310
+  * ✅ org.apache.maven:maven-settings-builder:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19311
+  * ✅  org.apache.maven:maven-repository-metadata:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19312
+  * ✅ org.apache.maven:maven-aether-provider:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19313
+  * ✅ com.google.inject:guice:jar:no_aop:4.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19314
+    * ✅ javax.inject:javax.inject:jar:1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19316
+    * ✅ aopalliance:aopalliance:jar:1.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19315
+  * ✅ org.codehaus.plexus:plexus-classworlds:jar:2.5.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19317
+  * ✅ org.sonatype.plexus:plexus-sec-dispatcher:jar:1.3 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19318
+    * ✅ org.sonatype.plexus:plexus-cipher:jar:1.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19319
 * ✅ org.gradle:gradle-core:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19347
 * ✅ org.gradle:gradle-model-core:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19348
 * ✅ org.gradle:gradle-base-services:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19349
@@ -82,35 +93,24 @@
     * ✅ org.antlr:antlr-runtime:jar:3.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19332
       * ✅ org.antlr:stringtemplate:jar:3.2.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19334
       * 🔶 antlr:antlr:jar:2.7.7 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19369
-    * 🔶 org.antlr:ST4:jar:4.0.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19335
+    * ✅ org.antlr:ST4:jar:4.0.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19335
   * ✅ org.apache.poi:poi:jar:3.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19373
-    * 🔶 org.apache.commons:commons-collections4:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19336
+    * ✅ org.apache.commons:commons-collections4:jar:4.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19336
   * ✅ org.apache.poi:poi-ooxml:jar:3.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19374
-    * 🔶 org.apache.poi:poi-ooxml-schemas:jar:3.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19375
+    * ✅ org.apache.poi:poi-ooxml-schemas:jar:3.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19375
       * ✅ org.apache.xmlbeans:xmlbeans:jar:2.6.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19337
         * ✅ stax:stax-api:jar:1.0.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19338
     * ✅ com.github.virtuald:curvesapi:jar:1.04 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19339
-  * 🔶 net.sf.opencsv:opencsv:jar:2.3 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19340
+  * ✅ net.sf.opencsv:opencsv:jar:2.3 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19340
   * ✅ nu.validator.htmlparser:htmlparser:jar:1.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19341
   * ✅ org.jsoup:jsoup:jar:1.7.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19342
   * ✅ com.google.guava:guava:jar:16.0.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19343
-  * 🔶 com.github.spullara.mustache.java:compiler:jar:0.7.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19377
+  * ✅ com.github.spullara.mustache.java:compiler:jar:0.7.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19377
   * ✅ org.apache.logging.log4j:log4j-api:jar:2.10.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19378
   * 🔶 org.apache.logging.log4j:log4j-core:jar:2.10.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19379
   * ✅ org.apache.logging.log4j:log4j-slf4j-impl:jar:2.10.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19380
   * ✅ com.google.code.gson:gson:jar:2.8.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19344
   * 🔶 net.sf.saxon:saxon-dom:jar:8.7 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19381
-* 🔶 org.apache.maven.plugin-tools:maven-plugin-annotations:jar:3.5.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19301 (base CQ for 3.5.1)
-* ✅ org.apache.maven:maven-core:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19310
-  * ✅ org.apache.maven:maven-settings-builder:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19311
-  * 🔶 org.apache.maven:maven-repository-metadata:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19312
-  * ✅ org.apache.maven:maven-aether-provider:jar:3.3.9 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19313
-  * ✅ com.google.inject:guice:jar:no_aop:4.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19314
-    * ✅ javax.inject:javax.inject:jar:1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19316
-    * ✅ aopalliance:aopalliance:jar:1.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19315
-  * ✅ org.codehaus.plexus:plexus-classworlds:jar:2.5.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19317
-  * ✅ org.sonatype.plexus:plexus-sec-dispatcher:jar:1.3 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19318
-    * ✅ org.sonatype.plexus:plexus-cipher:jar:1.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19319
 
 ## Test
 
@@ -125,8 +125,8 @@
   * ✅ org.codehaus.plexus:plexus-archiver:jar:2.2 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19194
     * ✅ org.codehaus.plexus:plexus-container-default:jar:1.0-alpha-9-stable-1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19195
     * ✅ org.codehaus.plexus:plexus-io:jar:2.0.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19196 (base CQ for 2.0.5)
+* ✅ org.springframework:spring-test:jar:5.1.2.RELEASE -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19324
 
 ### CQ opened, IP team involved
 * 🔶 org.assertj:assertj-core:jar:3.11.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19286
-* 🔶 org.springframework:spring-test:jar:5.1.2.RELEASE -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19324
 
