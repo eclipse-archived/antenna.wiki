@@ -126,7 +126,4 @@
     * ✅ org.codehaus.plexus:plexus-container-default:jar:1.0-alpha-9-stable-1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19195
     * ✅ org.codehaus.plexus:plexus-io:jar:2.0.4 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19196 (base CQ for 2.0.5)
 * ✅ org.springframework:spring-test:jar:5.1.2.RELEASE -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19324
-
-### CQ opened, IP team involved
-* 🔶 org.assertj:assertj-core:jar:3.11.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19286
-
+* ✅ org.assertj:assertj-core:jar:3.11.1 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19286
