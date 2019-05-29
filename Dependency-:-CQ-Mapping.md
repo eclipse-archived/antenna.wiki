@@ -69,7 +69,7 @@
 * ✅ org.drools:drools-core:jar:7.17.0.Final -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19356
 
 ### CQ opened, IP team involved
-* 🔶 org.spdx:spdx-tools:jar:2.1.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19212
+* ✅ org.spdx:spdx-tools:jar:2.1.15 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19212
   * ✅  org.apache.jena:jena-tdb:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19357
     * ✅ org.apache.jena:jena-arq:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19358
       * ✅ org.apache.jena:jena-core:jar:3.9.0 -> https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19359
